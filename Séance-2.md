@@ -4,5 +4,5 @@ Xin + Doriane + Lola: règles spéciales
        - Xin : la prise en passant (estimation 1h)
        - Doriane : petit roque (estimation 20-30min) 
        - Lola : grand roque (estimation 30-40min)
-Nous nous sommes rendu compte que petit, grand roque et la promotion font parti des coup possible dans la liste des coups possible donc nous n'avons pas eu à les coder.
+Nous nous sommes rendu compte que petit, grand roque et la promotion font parti des coup possible dans la liste des coups possible donc nous n'avons pas eu à les coder. De même pour prise en pasant.
 Tous : renseignement sur python chess
