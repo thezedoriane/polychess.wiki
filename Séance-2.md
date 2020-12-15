@@ -8,3 +8,4 @@ Nous nous sommes rendu compte que petit, grand roque et la promotion font parti 
 Tous : renseignement sur python chess
 Lola : obtenir une évaluation de polychess a partir d'une position FEN (estimation 10-20min) + recherche algo mini-max et alpha beta (+d'1h)
 Doriane: Recherche programme alpha beta et minmax pour trouver le meilleur coup à jouer(beaucoup trop de temps)
+Majid : Enregistrement chaque coup (estimation 20-30)
