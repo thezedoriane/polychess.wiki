@@ -7,5 +7,5 @@ Xin + Doriane + Lola: règles spéciales
 Nous nous sommes rendu compte que petit, grand roque et la promotion font parti des coup possible dans la liste des coups possible donc nous n'avons pas eu à les coder. De même pour prise en pasant.
 Tous : renseignement sur python chess
 Lola : obtenir une évaluation de polychess a partir d'une position FEN (estimation 10-20min) + recherche algo mini-max et alpha beta (+d'1h)
-Doriane: Recherche programme alpha beta et minmax pour trouver le meilleur coup à jouer(beaucoup trop de temps)
+Doriane: Recherche programme alpha beta et minmax pour trouver le meilleur coup à jouer(+d'1h)
 Majid : Enregistrement chaque coup (estimation 20-30)
