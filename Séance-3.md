@@ -1,0 +1,1 @@
+Lola : écrire le corps du programme (estimation 10-30min) puis rejoindre Doriane sur MiniMax
