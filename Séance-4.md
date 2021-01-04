@@ -1,2 +1,2 @@
-Lola afficher le tableau svg dans le corps principal de la fonction + enregistrer les coups (30min) + rajouter des commentaires pour rendre les fonctions plus compréhensible (10min).
+Lola afficher le tableau svg dans le corps principal de la fonction + enregistrer les coups (30min) + rajouter des commentaires pour rendre les fonctions plus compréhensible (10min) + corriger deplacePlayer (30min) + rejoindre doriane sur alpha beta pour l'aider a corriger (2h).
 Xin + Majid tester le pgn et finir le pgn (30min).
