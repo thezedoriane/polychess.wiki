@@ -1,3 +1,3 @@
-Lola afficher le tableau svg dans le corps principal de la fonction + enregistrer les coups (30min) + rajouter des commentaires pour rendre les fonctions plus compréhensible (10min) + corriger deplacePlayer (30min) + rajouter la sauvegarde de la partie dans le corp du programme (10min) + rejoindre doriane sur alpha beta pour l'aider a corriger (2h).
+Lola afficher le tableau svg dans le corps principal de la fonction + enregistrer les coups (30min) + rajouter des commentaires pour rendre les fonctions plus compréhensible (10min) + corriger deplacePlayer (30min) + rajouter la sauvegarde de la partie dans le corp du programme (10min) + rejoindre doriane sur alpha beta pour l'aider a corriger (2h) + ajouter choix_meilleur_coup_ab dans le corp du programme (20min).
 Xin + Majid tester le pgn et finir le pgn (30min).
 Doriane: créer alphabeta et la fonction choix_meilleur_coup_ab qui utilise alphabeta (4h) et améliorer la fonction eval(2h).
