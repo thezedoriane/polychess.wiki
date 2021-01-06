@@ -1,0 +1,1 @@
+Lola : aider doriane sur eval (1h)+ documentation (1h) + test des fonctions (2h)
